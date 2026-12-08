@@ -1,0 +1,99 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Wellbeing Hub | Booking confirmation</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="Community Wellbeing Hub home">
+            <img src="image/demo-logo.svg" alt="Community Wellbeing Hub logo">
+            <span>Wellbeing Hub</span>
+        </a>
+
+        <button id="text-size-button" type="button" aria-pressed="false">Larger text</button>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="events.html">Events</a>
+            <a href="news.html">News</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </nav>
+    </header>
+
+    <aside class="urgent-bar" aria-label="Urgent help">
+        <p>In immediate danger, call <a href="tel:999">999</a>. Need to talk now? Samaritans: <a href="tel:116123">116 123</a> (free, 24 hours).</p>
+    </aside>
+
+    <main id="main-content" class="confirmation-page" tabindex="-1">
+        <section class="confirmation-panel" aria-live="polite">
+            <div class="confirmation-icon" aria-hidden="true">&#10003;</div>
+            <p class="eyebrow">Booking confirmed</p>
+            <h1 id="confirm-heading" tabindex="-1">Your booking is confirmed!</h1>
+            <p class="confirmation-message">Thank you for choosing Community Wellbeing Hub. This is a prototype, so no details have been sent or saved.</p>
+
+            <div class="summary-card">
+                <h2>Booking details</h2>
+                <dl class="summary-list" id="confirm-summary"></dl>
+            </div>
+
+            <p class="button-row">
+                <a class="btn btn-primary" href="events.html">Back to events</a>
+                <a class="btn" href="index.html">Go to home</a>
+            </p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h2>Community Wellbeing Hub</h2>
+                <p>Free health and wellbeing support, activities and events for everyone in our community.</p>
+                <p>12 High Road, Dagenham</p>
+            </div>
+
+            <div>
+                <h2>Get in touch</h2>
+                <p><a href="tel:08000000000">0800 000 0000</a></p>
+                <p><a href="mailto:asutoshshiwakoti@gmail.com">asutoshshiwakoti@gmail.com</a></p>
+            </div>
+
+            <div>
+                <h2>Opening hours</h2>
+                <p>Monday to Saturday<br>9:00am to 5:00pm</p>
+                <p>Closed on Sundays</p>
+            </div>
+
+            <div>
+                <h2>Explore</h2>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="events.html">Events</a>
+                    <a href="news.html">News</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="booking.html">Book Now</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Community Wellbeing Hub</p>
+            <p>Student prototype. All services, events and people are fictional.</p>
+            <p><a href="contact.html#accessibility">Accessibility</a></p>
+        </div>
+    </footer>
+
+    <script src="js/javascript.js"></script>
+</body>
+</html>

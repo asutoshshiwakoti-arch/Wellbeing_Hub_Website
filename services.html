@@ -1,0 +1,209 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Wellbeing Hub | Services</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="Community Wellbeing Hub home">
+            <img src="image/demo-logo.svg" alt="Community Wellbeing Hub logo">
+            <span>Wellbeing Hub</span>
+        </a>
+
+        <button id="text-size-button" type="button" aria-pressed="false">Larger text</button>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html" class="active" aria-current="page">Services</a>
+            <a href="events.html">Events</a>
+            <a href="news.html">News</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </nav>
+    </header>
+
+    <aside class="urgent-bar" aria-label="Urgent help">
+        <p>In immediate danger, call <a href="tel:999">999</a>. Need to talk now? Samaritans: <a href="tel:116123">116 123</a> (free, 24 hours).</p>
+    </aside>
+
+    <main id="main-content" class="services-page" tabindex="-1">
+        <header class="page-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Services</span>
+            </nav>
+            <h1>Service directory</h1>
+            <p class="lead">Search, or open a topic to see the services inside it.</p>
+        </header>
+
+        <form class="search-form" role="search" onsubmit="return false">
+            <label for="service-search">Search services</label>
+            <input type="search" id="service-search" autocomplete="off">
+        </form>
+        <p id="search-result" role="status"></p>
+        <p><button type="button" class="btn" id="toggle-topics">Open all topics</button></p>
+
+        <details class="topic topic-mental" id="mental">
+            <summary><img src="image/icon-mental.svg" alt="" width="40" height="40"><h2>Mental health</h2></summary>
+            <div class="feature-grid">
+                    <article class="card service">
+                        <h3>Talk Space drop-in</h3>
+                        <p class="chip">Free</p>
+                        <p>Informal chat with a trained listener. No appointment needed.</p>
+                        <dl>
+                            <dt>For</dt><dd>Adults 18+</dd>
+                            <dt>When</dt><dd>Mondays, 10:00 to 12:00</dd>
+                            <dt>Where</dt><dd>Room 1</dd>
+                        </dl>
+                        <p><a href="contact.html?about=Talk+Space+drop-in">Ask about Talk Space drop-in</a></p>
+                    </article>
+                    <article class="card service">
+                        <h3>Stress and Sleep course</h3>
+                        <p class="chip">Free</p>
+                        <p>Six weekly sessions on practical coping skills.</p>
+                        <dl>
+                            <dt>For</dt><dd>Adults 18+</dd>
+                            <dt>When</dt><dd>Wednesdays, 18:00</dd>
+                            <dt>Where</dt><dd>Room 2</dd>
+                        </dl>
+                        <p><a href="contact.html?about=Stress+and+Sleep+course">Ask about Stress and Sleep course</a></p>
+                    </article>
+            </div>
+        </details>
+
+        <details class="topic topic-activity" id="activity">
+            <summary><img src="image/icon-activity.svg" alt="" width="40" height="40"><h2>Physical activity</h2></summary>
+            <div class="feature-grid">
+                    <article class="card service">
+                        <h3>Walk and Talk</h3>
+                        <p class="chip">Free</p>
+                        <p>A gentle 30-minute group walk.</p>
+                        <dl>
+                            <dt>For</dt><dd>All ages</dd>
+                            <dt>When</dt><dd>Tuesdays, 10:30</dd>
+                            <dt>Where</dt><dd>Main entrance</dd>
+                        </dl>
+                        <p><a href="contact.html?about=Walk+and+Talk">Ask about Walk and Talk</a></p>
+                    </article>
+                    <article class="card service">
+                        <h3>Chair Exercise</h3>
+                        <p class="chip">Free</p>
+                        <p>Seated movement to build strength and balance.</p>
+                        <dl>
+                            <dt>For</dt><dd>Older adults</dd>
+                            <dt>When</dt><dd>Thursdays, 11:00</dd>
+                            <dt>Where</dt><dd>Main hall</dd>
+                        </dl>
+                        <p><a href="contact.html?about=Chair+Exercise">Ask about Chair Exercise</a></p>
+                    </article>
+            </div>
+        </details>
+
+        <details class="topic topic-family" id="family">
+            <summary><img src="image/icon-family.svg" alt="" width="40" height="40"><h2>Family support</h2></summary>
+            <div class="feature-grid">
+                    <article class="card service">
+                        <h3>Stay and Play</h3>
+                        <p class="chip">Free</p>
+                        <p>Play, meet other parents and ask for advice.</p>
+                        <dl>
+                            <dt>For</dt><dd>Parents and under-5s</dd>
+                            <dt>When</dt><dd>Fridays, 09:30</dd>
+                            <dt>Where</dt><dd>Family room</dd>
+                        </dl>
+                        <p><a href="contact.html?about=Stay+and+Play">Ask about Stay and Play</a></p>
+                    </article>
+                    <article class="card service">
+                        <h3>Parent Advice Desk</h3>
+                        <p class="chip">Free</p>
+                        <p>Help with parenting, school and money worries.</p>
+                        <dl>
+                            <dt>For</dt><dd>Parents and carers</dd>
+                            <dt>When</dt><dd>Wednesdays, 13:00</dd>
+                            <dt>Where</dt><dd>Room 1</dd>
+                        </dl>
+                        <p><a href="contact.html?about=Parent+Advice+Desk">Ask about Parent Advice Desk</a></p>
+                    </article>
+            </div>
+        </details>
+
+        <details class="topic topic-social" id="social">
+            <summary><img src="image/icon-social.svg" alt="" width="40" height="40"><h2>Social connection</h2></summary>
+            <div class="feature-grid">
+                    <article class="card service">
+                        <h3>Digital Help Desk</h3>
+                        <p class="chip">Free</p>
+                        <p>One-to-one help with phones, forms and booking online.</p>
+                        <dl>
+                            <dt>For</dt><dd>Anyone</dd>
+                            <dt>When</dt><dd>Tuesdays, 14:00</dd>
+                            <dt>Where</dt><dd>Library corner</dd>
+                        </dl>
+                        <p><a href="contact.html?about=Digital+Help+Desk">Ask about Digital Help Desk</a></p>
+                    </article>
+                    <article class="card service">
+                        <h3>Community Coffee</h3>
+                        <p class="chip">Free</p>
+                        <p>A relaxed way to meet neighbours.</p>
+                        <dl>
+                            <dt>For</dt><dd>Anyone</dd>
+                            <dt>When</dt><dd>Saturdays, 10:00</dd>
+                            <dt>Where</dt><dd>Cafe</dd>
+                        </dl>
+                        <p><a href="contact.html?about=Community+Coffee">Ask about Community Coffee</a></p>
+                    </article>
+            </div>
+        </details>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h2>Community Wellbeing Hub</h2>
+                <p>Free health and wellbeing support, activities and events for everyone in our community.</p>
+                <p>12 High Road, Dagenham</p>
+            </div>
+
+            <div>
+                <h2>Get in touch</h2>
+                <p><a href="tel:08000000000">0800 000 0000</a></p>
+                <p><a href="mailto:asutoshshiwakoti@gmail.com">asutoshshiwakoti@gmail.com</a></p>
+            </div>
+
+            <div>
+                <h2>Opening hours</h2>
+                <p>Monday to Saturday<br>9:00am to 5:00pm</p>
+                <p>Closed on Sundays</p>
+            </div>
+
+            <div>
+                <h2>Explore</h2>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="events.html">Events</a>
+                    <a href="news.html">News</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="booking.html">Book Now</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Community Wellbeing Hub</p>
+            <p>Student prototype. All services, events and people are fictional.</p>
+            <p><a href="contact.html#accessibility">Accessibility</a></p>
+        </div>
+    </footer>
+
+    <script src="js/javascript.js"></script>
+</body>
+</html>

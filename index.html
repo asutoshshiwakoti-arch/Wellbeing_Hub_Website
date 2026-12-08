@@ -1,0 +1,252 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Wellbeing Hub | Home</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="Community Wellbeing Hub home">
+            <img src="image/demo-logo.svg" alt="Community Wellbeing Hub logo">
+            <span>Wellbeing Hub</span>
+        </a>
+
+        <button id="text-size-button" type="button" aria-pressed="false">Larger text</button>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+            <a href="index.html" class="active" aria-current="page">Home</a>
+            <a href="services.html">Services</a>
+            <a href="events.html">Events</a>
+            <a href="news.html">News</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </nav>
+    </header>
+
+    <aside class="urgent-bar" aria-label="Urgent help">
+        <p>In immediate danger, call <a href="tel:999">999</a>. Need to talk now? Samaritans: <a href="tel:116123">116 123</a> (free, 24 hours).</p>
+    </aside>
+
+    <main id="main-content" class="home-page" tabindex="-1">
+        <section class="hero band band-hero">
+            <div class="hero-text">
+                <p class="hero-badge">Free &middot; No referral needed &middot; Everyone welcome</p>
+                <h1>Feel supported, connected and active</h1>
+                <p class="lead">Welcome to the Community Wellbeing Hub. Find friendly local services, activities and events for your health and wellbeing, all in one place.</p>
+                <p class="button-row">
+                    <a class="btn btn-primary" href="booking.html">Book a free place</a>
+                    <a class="btn btn-light" href="services.html">Find a service</a>
+                </p>
+            </div>
+            <div class="hero-visual">
+                <img class="hero-image" src="image/hero.svg" alt="Illustration of people of different ages chatting and walking together">
+                <div class="hero-float">
+                    <span class="hero-float-label">Next event</span>
+                    <strong>Chair Exercise taster</strong>
+                    <span>Thursday 3 December, 11:00am</span>
+                </div>
+            </div>
+        </section>
+
+        <ul class="trust-strip">
+            <li><span class="trust-icon" aria-hidden="true">&#10003;</span> Free to attend</li>
+            <li><span class="trust-icon" aria-hidden="true">&#10003;</span> No referral needed</li>
+            <li><span class="trust-icon" aria-hidden="true">&#10003;</span> Step-free, welcoming spaces</li>
+            <li><span class="trust-icon" aria-hidden="true">&#10003;</span> Help getting online</li>
+        </ul>
+
+        <section class="home-section" aria-labelledby="services-heading">
+            <p class="section-label">Our services</p>
+            <h2 id="services-heading">What do you need help with?</h2>
+            <p class="section-intro">Choose a topic to see what is on offer. If you are not sure, just ask and we will help you find the right support.</p>
+            <div class="feature-grid">
+                <article class="card topic-card topic-mental">
+                    <img src="image/icon-mental.svg" alt="" width="64" height="64">
+                    <h3><a href="services.html?topic=mental">Mental health</a></h3>
+                    <p>Talk to a trained listener in a safe, friendly space.</p>
+                    <span class="card-arrow" aria-hidden="true">Explore &rarr;</span>
+                </article>
+                <article class="card topic-card topic-activity">
+                    <img src="image/icon-activity.svg" alt="" width="64" height="64">
+                    <h3><a href="services.html?topic=activity">Physical activity</a></h3>
+                    <p>Gentle exercise sessions for all ages and abilities.</p>
+                    <span class="card-arrow" aria-hidden="true">Explore &rarr;</span>
+                </article>
+                <article class="card topic-card topic-family">
+                    <img src="image/icon-family.svg" alt="" width="64" height="64">
+                    <h3><a href="services.html?topic=family">Family support</a></h3>
+                    <p>Parent groups, child activities and practical advice.</p>
+                    <span class="card-arrow" aria-hidden="true">Explore &rarr;</span>
+                </article>
+                <article class="card topic-card topic-social">
+                    <img src="image/icon-social.svg" alt="" width="64" height="64">
+                    <h3><a href="services.html?topic=social">Social connection</a></h3>
+                    <p>Coffee mornings, befriending and help with getting online.</p>
+                    <span class="card-arrow" aria-hidden="true">Explore &rarr;</span>
+                </article>
+            </div>
+        </section>
+
+        <section class="home-section band band-white" aria-labelledby="steps-heading">
+            <p class="section-label">Simple to use</p>
+            <h2 id="steps-heading">How it works</h2>
+            <ol class="steps-list">
+                <li><strong>Find</strong> a service or event that suits you.</li>
+                <li><strong>Book</strong> a free place in about 2 minutes. No account needed.</li>
+                <li><strong>Come along.</strong> Tell us if you need any help getting here.</li>
+            </ol>
+        </section>
+
+        <section class="home-section" aria-labelledby="events-heading">
+            <p class="section-label">What's on</p>
+            <h2 id="events-heading">Upcoming events</h2>
+            <div class="event-list">
+                <article class="event-card">
+                    <div class="event-date" aria-hidden="true">
+                        <span class="event-day">3</span>
+                        <span class="event-month">Dec</span>
+                    </div>
+                    <div class="event-info">
+                        <span class="event-meta">Thursday 3 December, 11:00am</span>
+                        <h3>Chair Exercise taster</h3>
+                        <p>Main hall. Free.</p>
+                        <a class="btn" href="booking.html?event=e1">Book<span class="visually-hidden"> Chair Exercise taster</span></a>
+                    </div>
+                </article>
+                <article class="event-card">
+                    <div class="event-date" aria-hidden="true">
+                        <span class="event-day">5</span>
+                        <span class="event-month">Dec</span>
+                    </div>
+                    <div class="event-info">
+                        <span class="event-meta">Saturday 5 December, 10:00am</span>
+                        <h3>Community Coffee morning</h3>
+                        <p>Cafe. Free.</p>
+                        <a class="btn" href="booking.html?event=e2">Book<span class="visually-hidden"> Community Coffee morning</span></a>
+                    </div>
+                </article>
+                <article class="event-card">
+                    <div class="event-date" aria-hidden="true">
+                        <span class="event-day">9</span>
+                        <span class="event-month">Dec</span>
+                    </div>
+                    <div class="event-info">
+                        <span class="event-meta">Wednesday 9 December, 6:00pm</span>
+                        <h3>Better Sleep workshop</h3>
+                        <p>Room 2. Free.</p>
+                        <a class="btn" href="booking.html?event=e3">Book<span class="visually-hidden"> Better Sleep workshop</span></a>
+                    </div>
+                </article>
+            </div>
+            <p><a class="btn" href="events.html">View all events</a></p>
+        </section>
+
+        <section class="story-band band band-dark" aria-labelledby="story-heading">
+            <h2 id="story-heading" class="visually-hidden">A success story</h2>
+            <blockquote class="story-quote">
+                <p>The weekly walk gave me a reason to leave the house, and people to talk to. I feel like myself again.</p>
+                <footer>Sam, fictional resident <a href="news.html">Read more stories</a></footer>
+            </blockquote>
+        </section>
+
+        <section class="home-section" aria-labelledby="news-heading">
+            <p class="section-label">Community</p>
+            <h2 id="news-heading">Latest news and stories</h2>
+            <div class="feature-grid">
+                <article class="card news-card">
+                    <img src="image/news-1.svg" alt="" width="480" height="240">
+                    <div class="news-card-body">
+                        <p class="tag ">News</p>
+                        <h3>The Hub gets ready to open</h3>
+                        <p class="date">30 November 2026</p>
+                    </div>
+                </article>
+                <article class="card news-card">
+                    <img src="image/news-2.svg" alt="" width="480" height="240">
+                    <div class="news-card-body">
+                        <p class="tag tag-success">Success story</p>
+                        <h3>Finding my feet again</h3>
+                        <p class="date">20 November 2026</p>
+                    </div>
+                </article>
+                <article class="card news-card">
+                    <img src="image/news-3.svg" alt="" width="480" height="240">
+                    <div class="news-card-body">
+                        <p class="tag ">News</p>
+                        <h3>Digital help for first-time bookers</h3>
+                        <p class="date">12 November 2026</p>
+                    </div>
+                </article>
+            </div>
+            <p><a class="btn" href="news.html">See all news</a></p>
+        </section>
+
+        <section class="cta-banner" aria-labelledby="cta-heading">
+            <h2 id="cta-heading">Not sure where to start?</h2>
+            <p>Our friendly team can help you find the right service. Call, send a message or just drop in.</p>
+            <p class="button-row">
+                <a class="btn btn-primary" href="contact.html">Contact us</a>
+                <a class="btn btn-light" href="tel:08000000000">Call 0800 000 0000</a>
+            </p>
+        </section>
+
+        <section class="care-card care-card-urgent" aria-labelledby="urgent-heading">
+            <h2 id="urgent-heading">Need urgent help?</h2>
+            <div class="care-card-body">
+                <p>If you or someone else is in immediate danger, call <a href="tel:999">999</a>.</p>
+                <p>For urgent medical or mental health help in England, call <a href="tel:111">NHS 111</a>. To talk to someone any time, call Samaritans free on <a href="tel:116123">116 123</a>.</p>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h2>Community Wellbeing Hub</h2>
+                <p>Free health and wellbeing support, activities and events for everyone in our community.</p>
+                <p>12 High Road, Dagenham</p>
+            </div>
+
+            <div>
+                <h2>Get in touch</h2>
+                <p><a href="tel:08000000000">0800 000 0000</a></p>
+                <p><a href="mailto:asutoshshiwakoti@gmail.com">asutoshshiwakoti@gmail.com</a></p>
+            </div>
+
+            <div>
+                <h2>Opening hours</h2>
+                <p>Monday to Saturday<br>9:00am to 5:00pm</p>
+                <p>Closed on Sundays</p>
+            </div>
+
+            <div>
+                <h2>Explore</h2>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="events.html">Events</a>
+                    <a href="news.html">News</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="booking.html">Book Now</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Community Wellbeing Hub</p>
+            <p>Student prototype. All services, events and people are fictional.</p>
+            <p><a href="contact.html#accessibility">Accessibility</a></p>
+        </div>
+    </footer>
+
+    <script src="js/javascript.js"></script>
+</body>
+</html>

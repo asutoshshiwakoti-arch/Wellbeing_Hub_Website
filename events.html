@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Wellbeing Hub | Events</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="Community Wellbeing Hub home">
+            <img src="image/demo-logo.svg" alt="Community Wellbeing Hub logo">
+            <span>Wellbeing Hub</span>
+        </a>
+
+        <button id="text-size-button" type="button" aria-pressed="false">Larger text</button>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="events.html" class="active" aria-current="page">Events</a>
+            <a href="news.html">News</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </nav>
+    </header>
+
+    <aside class="urgent-bar" aria-label="Urgent help">
+        <p>In immediate danger, call <a href="tel:999">999</a>. Need to talk now? Samaritans: <a href="tel:116123">116 123</a> (free, 24 hours).</p>
+    </aside>
+
+    <main id="main-content" class="events-page" tabindex="-1">
+        <header class="page-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Events</span>
+            </nav>
+            <h1>Events and workshops</h1>
+            <p class="lead">Choose a date on the calendar, or filter the list by topic.</p>
+        </header>
+
+        <div class="events-layout">
+            <section aria-labelledby="calendar-heading">
+                <h2 id="calendar-heading">Calendar</h2>
+                <div class="button-row">
+                    <button type="button" class="btn" id="prev-month">Previous month</button>
+                    <button type="button" class="btn" id="next-month">Next month</button>
+                </div>
+                <table class="calendar">
+                    <caption id="month-name" aria-live="polite"></caption>
+                    <thead>
+                        <tr>
+                            <th abbr="Monday">Mo</th><th abbr="Tuesday">Tu</th><th abbr="Wednesday">We</th><th abbr="Thursday">Th</th><th abbr="Friday">Fr</th><th abbr="Saturday">Sa</th><th abbr="Sunday">Su</th>
+                        </tr>
+                    </thead>
+                    <tbody id="calendar-days"></tbody>
+                </table>
+                <p>Dark dates have events. Select one to filter the list.</p>
+            </section>
+
+            <section aria-labelledby="list-heading">
+                <h2 id="list-heading">Event list</h2>
+                <label for="topic-filter">Topic</label>
+                <select id="topic-filter">
+                    <option value="">All topics</option>
+                    <option value="mental">Mental health</option>
+                    <option value="activity">Physical activity</option>
+                    <option value="family">Family support</option>
+                    <option value="social">Social connection</option>
+                </select>
+                <p id="event-status" role="status"></p>
+                <button type="button" class="btn" id="clear-date" hidden>Show all dates</button>
+                <div class="event-list" id="event-list"></div>
+                <noscript><p>The calendar needs JavaScript. Please <a href="contact.html">contact us</a> for the event list.</p></noscript>
+            </section>
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h2>Community Wellbeing Hub</h2>
+                <p>Free health and wellbeing support, activities and events for everyone in our community.</p>
+                <p>12 High Road, Dagenham</p>
+            </div>
+
+            <div>
+                <h2>Get in touch</h2>
+                <p><a href="tel:08000000000">0800 000 0000</a></p>
+                <p><a href="mailto:asutoshshiwakoti@gmail.com">asutoshshiwakoti@gmail.com</a></p>
+            </div>
+
+            <div>
+                <h2>Opening hours</h2>
+                <p>Monday to Saturday<br>9:00am to 5:00pm</p>
+                <p>Closed on Sundays</p>
+            </div>
+
+            <div>
+                <h2>Explore</h2>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="events.html">Events</a>
+                    <a href="news.html">News</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="booking.html">Book Now</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Community Wellbeing Hub</p>
+            <p>Student prototype. All services, events and people are fictional.</p>
+            <p><a href="contact.html#accessibility">Accessibility</a></p>
+        </div>
+    </footer>
+
+    <script src="js/javascript.js"></script>
+</body>
+</html>

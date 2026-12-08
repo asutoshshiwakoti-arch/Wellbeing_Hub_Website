@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Wellbeing Hub | Contact and support</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="Community Wellbeing Hub home">
+            <img src="image/demo-logo.svg" alt="Community Wellbeing Hub logo">
+            <span>Wellbeing Hub</span>
+        </a>
+
+        <button id="text-size-button" type="button" aria-pressed="false">Larger text</button>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="events.html">Events</a>
+            <a href="news.html">News</a>
+            <a href="contact.html" class="active" aria-current="page">Contact</a>
+            <a href="booking.html" class="btn btn-primary">Book Now</a>
+        </nav>
+    </header>
+
+    <aside class="urgent-bar" aria-label="Urgent help">
+        <p>In immediate danger, call <a href="tel:999">999</a>. Need to talk now? Samaritans: <a href="tel:116123">116 123</a> (free, 24 hours).</p>
+    </aside>
+
+    <main id="main-content" class="contact-page" tabindex="-1">
+        <header class="page-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Contact and support</span>
+            </nav>
+            <h1>Contact and support</h1>
+        </header>
+
+        <section class="care-card care-card-urgent" aria-labelledby="urgent-heading">
+            <h2 id="urgent-heading">Urgent help</h2>
+            <div class="care-card-body">
+                <ul>
+                    <li>Emergency: <a href="tel:999">999</a></li>
+                    <li>Urgent medical or mental health help in England: <a href="tel:111">NHS 111</a></li>
+                    <li>Samaritans: <a href="tel:116123">116 123</a> (free, 24 hours)</li>
+                </ul>
+            </div>
+        </section>
+
+        <section aria-labelledby="visit-heading">
+            <h2 id="visit-heading">Visit or call the Hub</h2>
+            <p>12 High Road, Dagenham<br>
+            Phone: <a href="tel:08000000000">0800 000 0000</a><br>
+            Open Monday to Saturday, 09:00 to 17:00.</p>
+        </section>
+
+        <section aria-labelledby="message-heading">
+            <h2 id="message-heading">Send a message</h2>
+            <div id="errors" class="error-box" role="alert" tabindex="-1" hidden></div>
+            <form id="contact-form" novalidate>
+                <div class="field">
+                    <label for="contact-name">Your name</label>
+                    <input type="text" id="contact-name" autocomplete="name">
+                </div>
+                <div class="field">
+                    <label for="contact-email">Email address</label>
+                    <input type="email" id="contact-email" autocomplete="email">
+                </div>
+                <div class="field">
+                    <label for="contact-message">Message</label>
+                    <textarea id="contact-message" rows="5"></textarea>
+                </div>
+                <button type="submit" class="btn btn-primary">Send message</button>
+            </form>
+            <p id="sent-message" role="status" tabindex="-1"></p>
+        </section>
+
+        <section aria-labelledby="accessibility">
+            <h2 id="accessibility">Accessibility</h2>
+            <p>This prototype aims to meet WCAG 2.2 level AA. It has not had a full independent audit. If something is hard to use, please tell us.</p>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h2>Community Wellbeing Hub</h2>
+                <p>Free health and wellbeing support, activities and events for everyone in our community.</p>
+                <p>12 High Road, Dagenham</p>
+            </div>
+
+            <div>
+                <h2>Get in touch</h2>
+                <p><a href="tel:08000000000">0800 000 0000</a></p>
+                <p><a href="mailto:asutoshshiwakoti@gmail.com">asutoshshiwakoti@gmail.com</a></p>
+            </div>
+
+            <div>
+                <h2>Opening hours</h2>
+                <p>Monday to Saturday<br>9:00am to 5:00pm</p>
+                <p>Closed on Sundays</p>
+            </div>
+
+            <div>
+                <h2>Explore</h2>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="events.html">Events</a>
+                    <a href="news.html">News</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="booking.html">Book Now</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Community Wellbeing Hub</p>
+            <p>Student prototype. All services, events and people are fictional.</p>
+            <p><a href="contact.html#accessibility">Accessibility</a></p>
+        </div>
+    </footer>
+
+    <script src="js/javascript.js"></script>
+</body>
+</html>

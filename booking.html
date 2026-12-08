@@ -1,0 +1,152 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Community Wellbeing Hub | Book an event</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Lexend:wght@400;600;700&display=swap">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <a class="skip-link" href="#main-content">Skip to main content</a>
+
+    <header class="site-header">
+        <a class="logo" href="index.html" aria-label="Community Wellbeing Hub home">
+            <img src="image/demo-logo.svg" alt="Community Wellbeing Hub logo">
+            <span>Wellbeing Hub</span>
+        </a>
+
+        <button id="text-size-button" type="button" aria-pressed="false">Larger text</button>
+        <button id="menu-button" type="button" aria-expanded="false" aria-controls="main-nav">Menu</button>
+
+        <nav id="main-nav" aria-label="Main navigation">
+            <a href="index.html">Home</a>
+            <a href="services.html">Services</a>
+            <a href="events.html">Events</a>
+            <a href="news.html">News</a>
+            <a href="contact.html">Contact</a>
+            <a href="booking.html" class="btn btn-primary" aria-current="page">Book Now</a>
+        </nav>
+    </header>
+
+    <aside class="urgent-bar" aria-label="Urgent help">
+        <p>In immediate danger, call <a href="tel:999">999</a>. Need to talk now? Samaritans: <a href="tel:116123">116 123</a> (free, 24 hours).</p>
+    </aside>
+
+    <main id="main-content" class="booking-page" tabindex="-1">
+        <header class="page-header">
+            <nav class="breadcrumb" aria-label="Breadcrumb">
+                <a href="index.html">Home</a> <span aria-hidden="true">/</span> <span>Book an event</span>
+            </nav>
+            <h1>Book a free place</h1>
+            <p class="lead">It takes about 2 minutes. You can go back and change your answers.</p>
+        </header>
+
+        <div id="errors" class="error-box" role="alert" tabindex="-1" hidden></div>
+
+        <form id="booking-form" novalidate>
+            <p id="progress" class="progress" role="status"></p>
+
+            <fieldset class="step">
+                <legend tabindex="-1">Choose an event</legend>
+                <div class="field">
+                    <label for="event">Event</label>
+                    <select id="event" name="event">
+                        <option value="">Select an event</option>
+                    </select>
+                </div>
+                <div class="field">
+                    <label for="places">Number of places</label>
+                    <select id="places" name="places">
+                        <option>1</option><option>2</option><option>3</option><option>4</option>
+                    </select>
+                </div>
+            </fieldset>
+
+            <fieldset class="step">
+                <legend tabindex="-1">Your details</legend>
+                <div class="field">
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" autocomplete="name">
+                </div>
+                <div class="field">
+                    <label for="email">Email address (optional if you give a phone number)</label>
+                    <input type="email" id="email" name="email" autocomplete="email">
+                </div>
+                <div class="field">
+                    <label for="phone">Phone number (optional if you give an email)</label>
+                    <input type="tel" id="phone" name="phone" autocomplete="tel">
+                </div>
+                <div class="field">
+                    <label for="access">Access needs (optional)</label>
+                    <span class="hint" id="access-hint">For example step-free access or a hearing loop.</span>
+                    <textarea id="access" name="access" rows="3" aria-describedby="access-hint"></textarea>
+                </div>
+            </fieldset>
+
+            <fieldset class="step">
+                <legend tabindex="-1">Check your answers</legend>
+                <div class="summary-card">
+                    <h2>Booking details</h2>
+                    <dl class="summary-list" id="summary"></dl>
+                </div>
+                <div class="field checkbox">
+                    <input type="checkbox" id="consent" name="consent">
+                    <label for="consent">I agree that the Hub can use these details to manage my booking</label>
+                </div>
+            </fieldset>
+
+            <p class="button-row">
+                <button type="button" class="btn" id="back-button">Back</button>
+                <button type="submit" class="btn btn-primary" id="next-button">Continue</button>
+            </p>
+        </form>
+
+        <noscript><p>The online form needs JavaScript. Please <a href="contact.html">contact us</a> to book.</p></noscript>
+    </main>
+
+    <footer class="site-footer">
+        <div class="footer-content">
+            <div class="footer-about">
+                <h2>Community Wellbeing Hub</h2>
+                <p>Free health and wellbeing support, activities and events for everyone in our community.</p>
+                <p>12 High Road, Dagenham</p>
+            </div>
+
+            <div>
+                <h2>Get in touch</h2>
+                <p><a href="tel:08000000000">0800 000 0000</a></p>
+                <p><a href="mailto:asutoshshiwakoti@gmail.com">asutoshshiwakoti@gmail.com</a></p>
+            </div>
+
+            <div>
+                <h2>Opening hours</h2>
+                <p>Monday to Saturday<br>9:00am to 5:00pm</p>
+                <p>Closed on Sundays</p>
+            </div>
+
+            <div>
+                <h2>Explore</h2>
+                <nav class="footer-nav" aria-label="Footer navigation">
+                    <a href="index.html">Home</a>
+                    <a href="services.html">Services</a>
+                    <a href="events.html">Events</a>
+                    <a href="news.html">News</a>
+                    <a href="contact.html">Contact</a>
+                    <a href="booking.html">Book Now</a>
+                </nav>
+            </div>
+        </div>
+
+        <div class="footer-bottom">
+            <p>&copy; 2026 Community Wellbeing Hub</p>
+            <p>Student prototype. All services, events and people are fictional.</p>
+            <p><a href="contact.html#accessibility">Accessibility</a></p>
+        </div>
+    </footer>
+
+    <script src="js/javascript.js"></script>
+</body>
+</html>
